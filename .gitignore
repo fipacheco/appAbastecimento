@@ -1,0 +1,25 @@
+# Node/Angular
+node_modules/
+.angular/
+www/
+
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs e temporários
+*.log
+*.tmp
+
+# Android/Gradle
+android/**/build/
+android/.gradle/
+android/local.properties
+android/.idea/
+
+# Capacitor assets copiados (já são gerados pelo sync)
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/res/xml/config.xml
